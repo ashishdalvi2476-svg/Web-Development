@@ -11,4 +11,5 @@ Open Graph (OG) Tags: Add OG tags for better social media sharing.
 Favicon: Add a favicon for your CV page.
 
 
-Project URL : https://first-dev-project.netlify.app/
+Project URL : [https://first-dev-project.netlify.app/](https://roadmap.sh/projects/single-page-cv)
+Deployed URL : https://first-dev-project.netlify.app/
