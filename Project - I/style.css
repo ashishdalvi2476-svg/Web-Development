@@ -1,0 +1,25 @@
+#name{
+    margin-left: 70px;
+}
+#overview{
+    margin-left: 70px;
+    color: green;
+}
+
+address{
+    margin-left: 70px;
+}
+
+h5{
+    color: green;
+}
+
+main{
+    margin-left: 70px;
+}
+
+a{
+    text-decoration: none;
+    color: rgb(0, 162, 255);
+    margin: 20px;
+}
