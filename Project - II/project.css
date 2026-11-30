@@ -1,0 +1,33 @@
+nav{
+    display: flex;
+    justify-content: space-between;
+}
+
+#name{
+    padding: 10px;
+}
+
+#links{
+    margin: 20px;
+    padding: 10px;
+}
+
+a{
+    padding: 10px;
+    text-decoration: none;
+    color: rgba(0, 179, 255, 0.904);
+    font-size: 20px;
+}
+
+#message{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+#coming{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
