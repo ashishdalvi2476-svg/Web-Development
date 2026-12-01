@@ -1,0 +1,24 @@
+/*  Applying style to all position */
+/* #parent p{
+    color: red;
+} */
+
+/* Applying the style to only those element which is direct child */
+/* #parent > p{
+    color: red;
+} */
+
+/* Applying the style only if it is present */
+/* #parent:has( > p)  > p{
+    color: red;
+} */
+
+/* Applying the style to just the next tag which is present after a tag */
+/* #parent:has( > p) p+p{
+    color: red;
+} */
+
+/* Applying the style to all the next tag which is present after a tag */
+#parent:has( > p) > p~p{
+    color: red;
+}
